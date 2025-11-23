@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="490bb323-b314-4bd5-a327-a7741725f86a" name="fhcloudi" url="https://mt231045-20427.php.fhstp.cc">
+        <fileTransfer accessType="SFTP" host="php.fhstp.cc" port="22" sshConfigId="54e79c9c-25ed-4d6f-9012-7e77674c97a8" sshConfig="php-mt231045-20427@php.fhstp.cc:22 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
